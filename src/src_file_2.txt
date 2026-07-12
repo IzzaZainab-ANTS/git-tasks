@@ -1,5 +1,5 @@
-<<<<<<< HEAD
+HEAD
 Main version
-=======
 This is line 1.
->>>>>>> 3e66b2c (Add first line to src_file_2)
+This is line 2.
+
