@@ -6,4 +6,8 @@ This is line 2.
 
 =======
 This is line 3.
+<<<<<<< HEAD
 >>>>>>> 2873def (Add third line to src_file_2)
+=======
+This is line 4.
+>>>>>>> d864945 (Add fourth line to src_file_2)
